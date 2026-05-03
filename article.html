@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文章详情 - 我的生活博客</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 头部导航 -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="site-title">🌿 我的生活博客</div>
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="tags.html">标签</a>
+        <a href="about.html">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主内容 -->
+  <main class="container">
+
+    <a href="index.html" class="back-link">返回首页</a>
+
+    <!-- 文章详情（JS 渲染） -->
+    <article class="article-detail" id="article-detail">
+      <div class="empty">正在加载文章...</div>
+    </article>
+
+    <!-- 底部导航 -->
+    <div style="margin-top: 32px; text-align:center;">
+      <a href="index.html" class="back-link">← 返回首页</a>
+    </div>
+
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    © 2026 我的生活博客 · 用 ❤️ 和代码搭建
+  </footer>
+
+  <!-- Markdown 渲染依赖 -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
